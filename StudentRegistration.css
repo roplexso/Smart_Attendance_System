@@ -1,0 +1,76 @@
+/* src/components/StudentRegistration.css */
+
+.registration-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.camera-section {
+  margin: 20px 0;
+}
+
+.preview {
+  margin-top: 10px;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;   /* stack buttons vertically */
+  gap: 10px;                /* spacing between buttons */
+  margin-top: 20px;
+}
+
+.button-group button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.button-group button:hover {
+  background: #0056b3;
+}
+
+.register-btn {
+  background: #28a745 !important;
+}
+
+.register-btn:hover {
+  background: #1e7e34 !important;
+}
